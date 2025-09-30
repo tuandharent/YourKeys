@@ -1,0 +1,2 @@
+# Core Module
+This directory contains core business logic and services.

@@ -1,0 +1,57 @@
+{
+  "name": "yourkeys",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Professional API key management platform for developers and teams",
+  "keywords": [
+    "api-key",
+    "management",
+    "security",
+    "encryption",
+    "developer-tools"
+  ],
+  "author": "YourKeys Team",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@langchain/community": "^0.3.41",
+    "@langchain/core": "^0.3.49",
+    "@supabase/supabase-js": "^2.49.4",
+    "langchain": "^0.3.24",
+    "next": "15.3.1",
+    "next-auth": "^4.24.11",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "22.15.2",
+    "@types/react": "19.1.2",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9",
+    "eslint-config-next": "15.3.1",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^4.1.4",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/yourkeys.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/yourkeys/issues"
+  },
+  "homepage": "https://yourkeys.com",
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}
